@@ -1,4 +1,4 @@
-This repository showcases how I designed and implemented Jira Service Management from scratch as a centralized intake and triage hub supporting IT and cybersecurity engineering teams, as well as multiple external vendors.
+This repository showcases how I designed and implemented Jira Service Management from scratch as a centralized intake and triage hub supporting IT and cybersecurity engineering teams, as well as multiple external vendors. (Screenshot in asset folder)
 
 The setup focused on workflow design, automation, SLA management, and operational efficiency in a high-impact incident management environment.
 
