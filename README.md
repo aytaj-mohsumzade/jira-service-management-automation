@@ -1,19 +1,18 @@
-# Jira Service Management: Automation & Triage Hub
+This repository showcases how I designed and implemented Jira Service Management from scratch as a centralized intake and triage hub supporting IT and cybersecurity engineering teams, as well as multiple external vendors.
 
-This repository showcases how I designed and implemented Jira Service Management
-from scratch as a centralized intake and triage hub for multi-vendor incident
-and service request management.
-
-The focus is on workflow design, automation, SLAs, and operational efficiency.
+The setup focused on workflow design, automation, SLA management, and operational efficiency in a high-impact incident management environment.
 
 
 Context & Goal
-The organization required a single, structured entry point for incidents and
-requests across multiple vendors and internal teams, replacing fragmented
-communication and manual coordination.
 
-The goal was to improve visibility, speed up triage, and reduce operational overhead.
+The organization required a single, structured entry point for cybersecurity
+incidents and service requests across internal IT teams and external vendors,
+replacing fragmented communication and manual coordination.
 
+The goal was to improve visibility, speed up triage, ensure clear ownership,
+and reduce operational overhead in incident handling.
+
+---
 
 What I Built
 - Single intake portal for incidents and service requests
